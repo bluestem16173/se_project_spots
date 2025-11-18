@@ -45,7 +45,7 @@
 }
 
 .card__title {
-  flex: 1;
+  flex: 0.96;
   font-family: "Poppins", sans-serif;
   font-weight: 700;
   font-size: 20px;
